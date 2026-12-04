@@ -11,7 +11,7 @@ Microsoft Teams es la herramienta de comunicación y colaboración de Microsoft 
 
 ## Lo que sabemos
 
-Fuente de todos los datos: brief del caso entregado en clase.
+Fuente de todos los datos: brief del caso entregado en clase, datos reales del producto — `docs/product/evidence/data/brief-del-caso.md`.
 
 **Cuentas y venta**
 - Cuentas por tamaño: 71% con menos de 100 licencias; 24% entre 100 y 1.000; 5% con más de 1.000. Ese 5% concentra el 58% de las licencias totales.
@@ -39,3 +39,6 @@ Ordenadas por impacto × incertidumbre. La primera es la próxima a atacar.
 3. [product] [viability] Quienes bajan de plan diciendo "pagamos por funciones que no usamos" son sobre todo cuentas de menos de 100 licencias. Las cuentas grandes renuevan por la suite M365 en conjunto, no por las funciones propias de Teams.
 4. [product] [value] Si los Team Leads pudieran elegir, una parte importante usaría otra herramienta para las reuniones de trabajo: usan Teams porque IT lo impone, no porque lo prefieran.
 5. [product] [value] Los Team Leads esperan que Teams les ayude con el "demasiadas reuniones", en vez de verlo como un problema de cultura en el que la herramienta no puede hacer nada.
+
+- [opportunity: colaboracion-en-vivo-en-reuniones] [value] Al menos la mitad de los Team Leads que conducen reuniones de más de 5 personas trabaja en vivo fuera de Teams (Docs, Miro, Jira u otra) en al menos una reunión por semana, y dedica 30 minutos o más por reunión a pasar después los acuerdos a mano.
+- [opportunity: colaboracion-en-vivo-en-reuniones] [viability] En las cuentas de 100 licencias o más, IT pagaría el salto de Premium a Max (USD 8 por usuario al mes) si con eso los equipos dejan de usar herramientas externas no aprobadas en sus reuniones.
